@@ -7,6 +7,19 @@
 
 ---
 
+## What makes this different
+
+| Typical BaZi project | This one |
+|---|---|
+| Chart, personality, six dimensions, all at once | One tier judgement |
+| Fix the structure, then the Useful God, then the luck | Read the luck first, infer the structure, verify against the natal chart |
+| The more detailed the claim, the more accurate it feels | Every claim carries a falsification condition |
+| Keep only the cases that matched | Failures are filed separately; originals are never rewritten |
+| "Drawing on many schools" | Eight books, one per section; divine-killers score 0 |
+| Anecdotes about famous people | A synthetic control pair, open to being refuted with real charts |
+
+In one line: this repository does not answer *what kind of person you are*. It answers *what tier you can reach*.
+
 ## The problem it addresses
 
 Two charts, both `正官格` — Officer as the month command, Wealth revealed at the hour, clean structure, no clashes. Classical texts describe both the same way: upright, suited to public office.
