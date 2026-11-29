@@ -1,0 +1,88 @@
+name: 提交一条反例 / 失败个案
+description: 用具体事实推翻本项目某条判断，并给出归因与规则修订
+title: "[反例] "
+labels: ["failure-case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交。这个仓库最需要的就是失败记录。
+        提交前请确认：原判断原样引用、证伪事实有年份、归因只选一层、至少产出一条规则修订。
+        只写「我觉得不准」而没有具体事实的，不会被视为有效贡献。
+
+  - type: textarea
+    id: original
+    attributes:
+      label: 原判断（原样引用）
+      description: 复制层次账里的 claim 与 falsify_if，不要改写、不要补充。
+      placeholder: |
+        claim: 以专业身份立身，上限在专业权威，不进决策序列
+        falsify_if: 若四十岁前取得可签字的决策岗，此判为错
+    validations:
+      required: true
+
+  - type: input
+    id: year_age
+    attributes:
+      label: 证伪发生的年份与年龄
+      placeholder: 2024 年 / 34 岁
+    validations:
+      required: true
+
+  - type: textarea
+    id: fact
+    attributes:
+      label: 实际发生了什么
+      description: 只写事实，不写解释。若能附证据来源（记录、公告、第三方陈述）更好。
+    validations:
+      required: true
+
+  - type: textarea
+    id: match
+    attributes:
+      label: 与 falsify_if 的对照
+      description: 逐字说明哪一条条件被满足了。对不上就不要提交。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: 归因层级（只选一层）
+      options:
+        - 操作错（排盘、时辰、节气、分金步骤）
+        - 取用错（主线判错、用神取错）
+        - 结构错（四档判据或权重不适用）
+        - 方法错（本方法在此类盘上失效）
+    validations:
+      required: true
+
+  - type: textarea
+    id: revision
+    attributes:
+      label: 规则修订
+      description: 原规则 → 改后 → 影响哪些已有记录。只归因不修订，反例就是情绪记录。
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 脱敏确认
+      options:
+        - label: 已去除姓名、住址、联系方式，个案使用代号
+          required: true
+        - label: 出生地仅保留到省级，已发生事件不含可识别的单位与人事关系
+          required: true
+        - label: 该个案当事人已知悉并同意公开讨论
+          required: true
+
+  - type: checkboxes
+    id: discipline
+    attributes:
+      label: 纪律确认
+      options:
+        - label: 我没有修改原判断的措辞
+          required: true
+        - label: 我知道反例不计入成功率统计，单独归档
+          required: true
