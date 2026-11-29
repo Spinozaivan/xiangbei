@@ -80,6 +80,14 @@ Plus a **failure archive**: refuted readings are appended, never rewritten. The 
 
 This accounting is adapted from the two-caliber statistics we use in trading review: declare the caliber before counting, so it cannot drift afterward; failed batches are filed separately and never folded into the hit rate.
 
+## Eight books, one section each
+
+The foundation is not "many schools consulted" — it is eight books from a private library: the six Ling Xueyi volumes (*Caiguan Ziping*, *Geju Zhenzhuan*, *Yongshen Jingyi*, *Liuqin Aojue*, *Shensha Zhiyao*, *Shuzao Fengping*), plus *Mingli Tanyuan* (Yuan Shushan) and *Bazi Yingyong Jingyanxue* (Qin Lunshi).
+
+Each stage of the method is assigned to one book. Disagreements from other books are recorded, not scored. Divine-killers (神煞) carry **0 out of 100** in the tier weighting — because they cannot be verified.
+
+The full division of labour, how disagreements are handled, and **which commonly-cited books are not in the library and are therefore never pretended to be read**, are in [`docs/07-典籍与取用.md`](docs/07-典籍与取用.md).
+
 ## Repository map
 
 | Path | Content |
@@ -90,6 +98,7 @@ This accounting is adapted from the two-caliber statistics we use in trading rev
 | [`docs/04-逆用.md`](docs/04-逆用.md) | Reverse use: procedure and its risks |
 | [`docs/05-双账与反例库.md`](docs/05-双账与反例库.md) | Tier ledger, event ledger, failure archive, tier criteria |
 | [`docs/06-边界.md`](docs/06-边界.md) | What this does not do; privacy; restraint in claims |
+| [`docs/07-典籍与取用.md`](docs/07-典籍与取用.md) | Division of labour across eight books; disagreements; books not held |
 | [`prompts/01-层次判定.md`](prompts/01-层次判定.md) | Main prompt — tier judgement only, no eight-dimension spread |
 | [`prompts/02-反例归档.md`](prompts/02-反例归档.md) | Attribution workflow after a reading is refuted |
 | [`templates/输入表.md`](templates/输入表.md) | Minimum input required to cast a chart |
@@ -113,13 +122,13 @@ This accounting is adapted from the two-caliber statistics we use in trading rev
 
 ## Sources and citation boundary
 
-Core method and terminology:
+The foundation is eight books from a private library, each assigned to one stage:
 
-- Ling Xueyi, *Caiguan Ziping*, *Geju Zhenzhuan*, *Yongshen Jingyi*, *Shuzao Fengping* — direct source for Xiangbei, fenjin, and four-tier grading
-- Yuan Shushan, *Mingli Tanyuan* — base text for chart casting and the disease-remedy doctrine
-- Qin Lunshi, *Bazi Yingyong Jingyanxue* — operational criteria for strength and rooting
+- Six Ling Xueyi volumes: *Caiguan Ziping* (facing/turning away, fenjin), *Geju Zhenzhuan* (structure formation and breach), *Yongshen Jingyi* (reverse use, Useful God selection), *Liuqin Aojue* (palace-star co-reading, boundary only), *Shensha Zhiyao* (corroboration, not scored), *Shuzao Fengping* (tier judgement for female charts)
+- *Mingli Tanyuan* (Yuan Shushan, eight volumes) — base text for chart casting, strength, and suitability
+- *Bazi Yingyong Jingyanxue* (Qin Lunshi) — operational criteria for rooting and strength
 
-*Yuanhai Ziping*, *Ziping Zhenquan*, *Ditian Sui*, *Qiongtong Baojian*, *Sanming Tonghui*, *Shenfeng Tongkao*, *Qianli Minggao* are used as **comparison texts** to cross-check conceptual divergences, not cited line by line. Where the original text has not been verified, no "as the book says" claim is made.
+**Not held**: *Yuanhai Ziping*, *Ziping Zhenquan*, *Ditian Sui*, *Qiongtong Baojian*, *Sanming Tonghui*, *Shenfeng Tongkao*, *Qianli Minggao*, *Guolao Xingzong*, *Xieji Bianfang Shu*. They appear only as citations inside *Mingli Tanyuan*; this project does not quote them line by line and makes no "as the book says" claims. See [`docs/07-典籍与取用.md`](docs/07-典籍与取用.md).
 
 ## Disclaimer
 
